@@ -3,12 +3,37 @@
 body {
   font-family: system-ui, sans-serif;
   text-align: left;
-  color: #c62f2f;
-  background-color: #8ffff9;
+  color: #000000;
+  background-color: #fff6b9;
+}
+/* Laud on ruudustik: veergude arvu paneb paika main.js */
+#board {
+  display: inline-grid;
+  gap: 3px;
+  padding: 10px;
+  background-color: #241f36;
+  border-radius: 12px;
+}
+
+/* Üks ruut */
+.cell {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  background-color: #2b2640;
+  border-radius: 4px;
+}
+
+/* Sein */
+.wall {
+  background-color: #5a5275;
 }
 
 h1 {
-  color: #ea0f0f;
+  color: #000000;
   font-size: 16px;
 }
 
